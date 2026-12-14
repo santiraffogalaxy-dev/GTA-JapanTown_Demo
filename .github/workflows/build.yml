@@ -4,6 +4,8 @@ on: [push, workflow_dispatch]
 jobs:
   build:
     runs-on: ubuntu-latest
+        env:
+      GIT_DEFAULT_HASH: sha256
     container: pspdev/pspdev:latest
     steps:
       - run: apk add --no-cache make
